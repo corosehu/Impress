@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sunaina ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #ffb6c1;
+            --soft-pink: #ffe4e1;
+            --text-dark: #4a4a4a;
+            --text-light: #6b6b6b;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(-45deg, #fff0f5, #ffe4e1, #ffffff, #ffb6c1);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-dark);
+            text-align: center;
+            position: relative;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Screen switching logic */
+        .screen {
+            display: none;
+            opacity: 0;
+            transform: scale(0.95);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .screen.active {
+            display: block;
+        }
+
+        .screen.show {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Typography */
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            color: #d1495b; /* Soft deep romantic red/pink */
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        p {
+            font-size: 1rem;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .subtext {
+            font-size: 0.9rem;
+            margin-top: -1rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+            color: #8c8c8c;
+        }
+
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        button {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            font-weight: 500;
+        }
+
+        .btn-primary {
+            background-color: #ff8fa3;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #ff748c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 143, 163, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: white;
+            color: #ff8fa3;
+        }
+
+        .btn-secondary:hover {
+            background-color: #fff0f3;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Screen 3 Specific Styles */
+        .top-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #ff8fa3;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .final-message {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 2rem 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(255, 182, 193, 0.2);
+            backdrop-filter: blur(4px);
+        }
+
+        .final-message h1 {
+            font-size: 1.8rem;
+        }
+
+        .final-message h2 {
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 400;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .final-message p {
+            margin-bottom: 0;
+            text-align: left;
+            color: var(--text-dark);
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            font-size: 1.5rem;
+            color: #ff8fa3;
+            opacity: 0;
+            z-index: 1;
+            animation: floatUp 6s linear forwards;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating hearts container -->
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <!-- Screen 1: Initial Question -->
+        <div id="screen-1" class="screen active show">
+            <h1>Sunaina… will you be mine? ❤️</h1>
+            <div class="btn-group">
+                <button class="btn-primary" onclick="goToScreen(3)">Yes 💖</button>
+                <button class="btn-secondary" onclick="goToScreen(2)">No 🙈</button>
+            </div>
+        </div>
+
+        <!-- Screen 2: If No is clicked -->
+        <div id="screen-2" class="screen">
+            <h1>Sunaina… don’t do that 🥺<br>please click on Yes 🙂‍↕️</h1>
+            <p class="subtext">Trust me… this is something from my heart ❤️</p>
+            <div class="btn-group">
+                <button class="btn-primary" onclick="goToScreen(3)">Yes 💖</button>
+            </div>
+        </div>
+
+        <!-- Screen 3: Final Love Message -->
+        <div id="screen-3" class="screen">
+            <div class="top-text">For Sunaina ❤️</div>
+            <div class="final-message">
+                <h1>Thank you for coming into my life, Sunaina ❤️</h1>
+                <h2>You’ve become something really special to me…</h2>
+                <p>
+                    Sunaina, I don’t know exactly when it started… but somewhere along the way, you became really important to me. The way you exist in my thoughts, in my day, in my little moments… it just feels right. You make things lighter, happier, and honestly… better. I don’t want something temporary, I want something real… something that stays. And if life ever gives me choices again and again, I think I’ll still choose you… every single time. ❤️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function goToScreen(screenNumber) {
+            // Find current active screen
+            const currentScreen = document.querySelector('.screen.active');
+            const nextScreen = document.getElementById(`screen-${screenNumber}`);
+
+            if (currentScreen && nextScreen) {
+                // Fade out current screen
+                currentScreen.classList.remove('show');
+
+                setTimeout(() => {
+                    currentScreen.classList.remove('active');
+
+                    // Prepare next screen
+                    nextScreen.classList.add('active');
+
+                    // Trigger reflow to ensure transition works
+                    void nextScreen.offsetWidth;
+
+                    // Fade in next screen
+                    nextScreen.classList.add('show');
+
+                    // If going to screen 3, start hearts animation
+                    if (screenNumber === 3) {
+                        startHearts();
+                    }
+                }, 800); // Wait for fade out CSS transition (0.8s)
+            }
+        }
+
+        function startHearts() {
+            const container = document.getElementById('hearts-container');
+            const hearts = ['❤️', '💖', '✨', '🌸'];
+
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.innerText = hearts[Math.floor(Math.random() * hearts.length)];
+
+                // Randomize position and size
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.animationDuration = (Math.random() * 3 + 4) + 's'; // 4s to 7s
+                heart.style.fontSize = (Math.random() * 1 + 1) + 'rem'; // 1rem to 2rem
+
+                container.appendChild(heart);
+
+                // Remove heart after animation to prevent DOM clutter
+                setTimeout(() => {
+                    heart.remove();
+                }, 7000);
+            }, 300); // Create a new heart every 300ms
+        }
+    </script>
+</body>
+</html>
